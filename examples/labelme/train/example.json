@@ -1,0 +1,100 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "sandbag_red",
+      "points": [
+        [
+          234.045,
+          125.716
+        ],
+        [
+          319.0,
+          238.29
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bear_brown",
+      "points": [
+        [
+          32.876,
+          22.887
+        ],
+        [
+          89.623,
+          63.03
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "tennis_green",
+      "points": [
+        [
+          140.254,
+          55.662
+        ],
+        [
+          179.249,
+          92.44
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "sandbag_lightblue",
+      "points": [
+        [
+          275.46,
+          39.576
+        ],
+        [
+          319.0,
+          86.495
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "bear_white",
+      "points": [
+        [
+          144.281,
+          21.061
+        ],
+        [
+          192.69,
+          54.136
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "example.jpg",
+  "imageData": null,
+  "imageHeight": 240,
+  "imageWidth": 320
+}
