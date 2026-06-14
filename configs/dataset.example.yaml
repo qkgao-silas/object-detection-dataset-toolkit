@@ -1,0 +1,10 @@
+path: ./outputs/yolo
+train: images/train
+val: images/val
+
+names:
+  0: bear_white
+  1: bear_brown
+  2: sandbag_lightblue
+  3: sandbag_red
+  4: tennis_green
